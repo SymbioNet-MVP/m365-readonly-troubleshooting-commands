@@ -4,7 +4,9 @@ A curated collection of **safe, read-only PowerShell and CLI diagnostic commands
 
 Every command in this repository is strictly **non-destructive** (read-only / `-WhatIf` safe) and designed for rapid root-cause analysis during live incidents without risking tenant or endpoint configuration changes.
 
-> 💡 **Interactive Diagnostics & Safety Checks:** Need structured incident workflows, destructive-verb checks, or audit-ready PDF reports? Try the free [IT Support Workspace Incident Resolver](https://itsupportworkspace.com) (no login required).
+>> 💡 **Free Interactive Browser Tools (No Login Required):**
+> * 🔎 **[Microsoft & Entra ID Error Code Decoder](https://itsupportworkspace.com)** – Instant lookup & 1-click ticket fixes for `AADSTS*`, `0x8018*` Intune MDM, OAuth, and HTTP `429` errors.
+> * 🛠️ **[IT Support Workspace Incident Resolver](https://itsupportworkspace.com)** – Structured root-cause diagnostics, destructive-verb safety checks, and audit-ready PDF reports.
 
 ---
 
@@ -110,6 +112,10 @@ Looking for complete incident runbooks, syntax checks, or standardized IT docume
 * 📖 **[138 Troubleshooting Playbooks](https://itsupportworkspace.com)** – Structured diagnostics for Entra ID, Intune, Exchange, VPN, and Windows.
 * ⚡ **[120+ Vetted PowerShell & CLI Commands](https://itsupportworkspace.com)** – Searchable command reference with destructive-action warnings.
 * 📋 **[Enterprise IT SOP Library](https://itsupportworkspace.com)** – Audit-ready Standard Operating Procedures for IT teams.
+* * 🔎 **[Free Error Code Decoder (AADSTS / Intune / OAuth)](https://itsupportworkspace.com)** – Decode Microsoft error prefixes and copy instant ticket summaries.
+* 🔐 **[Guide: Fix AADSTS50126 Invalid Username or Password](https://itsupportworkspace.com)** – Diagnose PHS, PTA, AD Sync, and credential cache loops.
+* 💻 **[Guide: Fix Intune MDM Enrollment Error 0x8018002A](https://itsupportworkspace.com)** – Verify MFA and Primary Refresh Token (`dsregcmd /status`).
+
 
 ---
 
